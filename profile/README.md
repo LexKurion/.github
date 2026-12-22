@@ -1,0 +1,34 @@
+# LexKurion
+
+Open-source **zero-dependency production infrastructure** for AI agents, CI/CD pipelines, and modern backend teams.
+
+Every tool in the LexKurion suite is MIT-licensed, runs natively on modern Node.js / edge runtimes with zero bloated dependencies, and solves one high-risk production problem or replaces an overpriced SaaS subscription.
+
+## Open-Source Suite
+
+| Project | What It Does | Replaces / Solves |
+| :--- | :--- | :--- |
+| [**mcp-safeproxy**](https://github.com/LexKurion/mcp-safeproxy) | MCP firewall, read-only policy engine, secret redactor, rate/budget limiter & JSONL audit proxy over stdio JSON-RPC 2.0 | Unprotected AI agent access to production MCP servers |
+| [**tracegate**](https://github.com/LexKurion/tracegate) | Git-native AI & MCP regression tester for CI/CD with contract validation, baseline diffing, offline replay & GitHub Actions summaries | Heavy cloud-locked LLM eval platforms |
+| [**hookvault**](https://github.com/LexKurion/hookvault) | Self-hosted webhook gateway with HMAC/Stripe/GitHub signature verification, SQLite durable queue, retries, DLQ & 1-click replay dashboard | Hookdeck / Svix per-event bills |
+| [**edgeflag**](https://github.com/LexKurion/edgeflag) | Edge-native feature flags, deterministic percentage rollouts & instant kill switches (Node.js, browsers & Cloudflare Workers KV) | LaunchDarkly per-seat fees |
+| [**pg-deploycheck**](https://github.com/LexKurion/pg-deploycheck) | Zero-config PostgreSQL migration lock analyzer, env schema validator & `.env.example` secret-leak scanner for CI/CD | Production outages from locking SQL & bad deploys |
+
+## Philosophy
+
+- **Zero dependencies:** Smaller supply-chain attack surface, instant installs, predictable performance.
+- **Erasable TypeScript:** Native Node 22.18+ / 26+ TypeScript execution with no build step required.
+- **Production-first:** Built to sit in CI pipelines, deploy gates, and live request paths.
+- **Local-first & self-hostable:** Your traces, webhooks, and flags stay in your infrastructure.
+
+## Links
+
+- Website: [lexkurion.com](https://lexkurion.com)
+- Contact: `contact@lexkurion.com`
+- Corporate Sponsorships: `sponsors@lexkurion.com`
+
+---
+
+## Sponsor LexKurion
+
+If any LexKurion tool saves your team engineering hours or reduces production risk, consider sponsoring development via [GitHub Sponsors](https://github.com/sponsors/lexkurion). See [SPONSORS.md](./SPONSORS.md) for individual and corporate tiers.
