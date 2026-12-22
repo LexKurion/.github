@@ -31,4 +31,4 @@ Every tool in the LexKurion suite is MIT-licensed, runs natively on modern Node.
 
 ## Sponsor LexKurion
 
-If any LexKurion tool saves your team engineering hours or reduces production risk, consider sponsoring development via [GitHub Sponsors](https://github.com/sponsors/lexkurion). See [SPONSORS.md](./SPONSORS.md) for individual and corporate tiers.
+If any LexKurion tool saves your team engineering hours or reduces production risk, consider sponsoring development via [GitHub Sponsors](https://github.com/sponsors/lexkurion). See [SPONSORS.md](https://github.com/LexKurion/.github/blob/main/SPONSORS.md) for individual and corporate tiers.
