@@ -75,7 +75,7 @@
     <!-- Metric Pills -->
     <g transform="translate(0, 140)">
       <rect x="0" y="0" width="136" height="32" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
-      <text x="68" y="21" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">12 MIT Repos</text>
+      <text x="68" y="21" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">18 MIT Repos</text>
 
       <rect x="148" y="0" width="150" height="32" rx="10" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
       <text x="223" y="21" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="600">0 Runtime Deps</text>

@@ -6,20 +6,20 @@
 
 <p align="center">
   <a href="https://lexkurion.com"><img src="https://img.shields.io/badge/Website-lexkurion.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://lexkurion.com/lab.html"><img src="https://img.shields.io/badge/Live%20Lab-PrivLab%20(0--Server)-6d28d9?style=for-the-badge" alt="PrivLab Live" /></a>
   <a href="https://github.com/sponsors/lexkurion"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
   <a href="https://github.com/LexKurion/.github/blob/main/SPONSORS.md"><img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="MIT License" /></a>
-  <img src="https://img.shields.io/badge/Runtime-Node%20%3E%3D22.18-1d4ed8?style=for-the-badge&logo=node.js&logoColor=white" alt="Node 22+" />
   <img src="https://img.shields.io/badge/Dependencies-0%20Runtime-0f172a?style=for-the-badge" alt="Zero Dependencies" />
 </p>
 
 <p align="center">
-  <strong>Zero-dependency, MIT-licensed production infrastructure</strong> for AI agents, Model Context Protocol (MCP) ecosystems, CI/CD pipelines, and backend teams.<br/>
-  Built natively on modern Node.js / edge runtimes — no bloated dependency trees, no vendor lock-in.
+  <strong>18 zero-dependency, MIT-licensed open-source tools</strong> across AI &amp; MCP security, local-first developer apps, native macOS utilities, browser workbenches, agent skills, Homebrew distribution, and production infrastructure.<br/>
+  No bloated dependency trees. No vendor lock-in. Try the zero-server browser tools live at <a href="https://lexkurion.com/lab.html"><strong>lexkurion.com/lab.html</strong></a>.
 </p>
 
 ---
 
-### Division 01 — AI Agent & MCP Security / Bridges
+### Division 01 — AI Agent & MCP Security (6 Repos)
 
 | Icon | Project | What It Does | Replaces / Solves |
 | :---: | :--- | :--- | :--- |
@@ -30,7 +30,18 @@
 | <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/mcp-registry.svg" width="30" height="30" alt="mcp-registry" /> | [**mcp-registry**](https://github.com/LexKurion/mcp-registry) | Local approved catalog for MCP server definitions with version-change approval resets, capability checks & audit logs | Unvetted MCP server sprawl |
 | <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/agentcost.svg" width="30" height="30" alt="agentcost" /> | [**agentcost**](https://github.com/LexKurion/agentcost) | Local SQLite cost ledger and chargeback reports for LLM usage and AI agent tool calls with budget enforcement | Unmonitored AI agent token spend |
 
-### Division 02 — Edge, CI/CD & Backend Infrastructure
+### Division 02 — AI DevX, Local UI & Native Tools (6 Repos)
+
+| Icon | Project | Platform / Format | What It Does |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/mcptrim.svg" width="30" height="30" alt="mcptrim" /> | [**mcptrim**](https://github.com/LexKurion/mcptrim) | Node 22+ CLI | Audits startup MCP token tax across Claude Code, Cursor, Codex, Windsurf, VS Code & Antigravity, flags duplicate/secret configs, and syncs one canonical config |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/sessionindex.svg" width="30" height="30" alt="sessionindex" /> | [**sessionindex**](https://github.com/LexKurion/sessionindex) | SQLite FTS5 + Local Web UI | Redacts secrets, indexes local AI coding transcripts into SQLite FTS5, and launches a sleek `127.0.0.1` search UI with Markdown handoff exports |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/privlab.svg" width="30" height="30" alt="privlab" /> | [**privlab**](https://github.com/LexKurion/privlab) | Browser Web Lab ([Live](https://lexkurion.com/lab.html)) | 100% client-side, zero-server DevTools workbench: Prompt Leak Scanner, Postgres Lock Analyzer, MCP Token Inspector & Web Crypto HMAC-SHA256 Verifier |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/skillcrate.svg" width="30" height="30" alt="skillcrate" /> | [**skillcrate**](https://github.com/LexKurion/skillcrate) | Cross-Agent Skill Pack | 6 battle-tested `SKILL.md` agent skills (Postgres locks, secret leaks, MCP security, zero-dep TS, releases, handoffs) + installer & verifier CLI |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/localtray.svg" width="30" height="30" alt="localtray" /> | [**localtray**](https://github.com/LexKurion/localtray) | Native Swift 6 / macOS | Apple Silicon menu-bar app monitoring live unified memory, local AI/MCP processes (Ollama, MLX, Claude, Codex, MCP) with 1-click stop & diagnostics |
+| <img src="https://raw.githubusercontent.com/LexKurion/.github/main/assets/icons/homebrew-tap.svg" width="30" height="30" alt="homebrew-tap" /> | [**homebrew-tap**](https://github.com/LexKurion/homebrew-tap) | Homebrew (macOS & Linux) | Official tap with SHA-256 verified Ruby formulae for one-command `brew install LexKurion/tap/<tool>` |
+
+### Division 03 — Edge, CI/CD & Backend Infrastructure (6 Repos)
 
 | Icon | Project | What It Does | Replaces / Solves |
 | :---: | :--- | :--- | :--- |
@@ -43,16 +54,16 @@
 
 ---
 
-### Engineering Philosophy
+### Quick Install via Homebrew
 
-- **Zero dependencies** — Minimal supply-chain attack surface, instant installs, predictable production behavior.
-- **Erasable TypeScript** — Runs natively on Node `>=22.18` with zero heavy build step required.
-- **Production-first** — Designed to sit directly inside CI pipelines, deploy gates, and live request paths.
-- **Local-first & MIT** — Your traces, webhooks, flags, and project context remain inside your infrastructure.
+```bash
+brew tap LexKurion/tap
+brew install mcptrim sessionindex mcp-safeproxy tracegate lexkurionai
+```
 
 ### The LexKurion Ecosystem
 
-**[lexkurion.com](https://lexkurion.com)** unites four independent divisions: **Software** (consumer, faith, productivity & on-device privacy apps across 72+ languages) · **Open Source** (these 12 MIT-licensed developer tools) · **Studios** (4K animated cinema & analytical journalism) · **Publishing** (global catalog & independent author platform).
+**[lexkurion.com](https://lexkurion.com)** unites four independent divisions: **Software** (consumer, faith, productivity & on-device privacy apps across 72+ languages) · **Open Source** (these 18 MIT-licensed developer tools + [PrivLab](https://lexkurion.com/lab.html)) · **Studios** (4K animated cinema & analytical journalism) · **Publishing** (global catalog & independent author platform).
 
 ---
 
@@ -62,4 +73,5 @@ If any LexKurion tool saves your team engineering hours or reduces production ri
 
 - Tiers & Enterprise Backing: **[SPONSORS.md](https://github.com/LexKurion/.github/blob/main/SPONSORS.md)**
 - Interactive Showcase: **[lexkurion.com/open-source.html](https://lexkurion.com/open-source.html)**
+- Live Zero-Server Lab: **[lexkurion.com/lab.html](https://lexkurion.com/lab.html)**
 - Contact & Corporate Invoicing: **`contact@lexkurion.co`**

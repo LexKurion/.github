@@ -26,7 +26,7 @@ Corporate inquiries & custom invoicing: **contact@lexkurion.co**
 ### Corporate Tiers
 
 #### Bronze Sponsor — $150 / month
-- Company logo and link in the README of **all 12 LexKurion open-source repositories**
+- Company logo and link in the README of **all 18 LexKurion open-source repositories**
 - Featured on [lexkurion.com](https://lexkurion.com)
 - Listed in release notes
 

@@ -4,7 +4,7 @@ Thank you for helping keep the **LexKurion** open-source ecosystem secure.
 
 ## Scope
 
-This policy applies to all public repositories under [`github.com/LexKurion`](https://github.com/LexKurion), including `mcp-safeproxy`, `tracegate`, `lexkurionai`, `promptleak`, `mcp-registry`, `agentcost`, `hookvault`, `edgeflag`, `pg-deploycheck`, `deployguard-ai`, `incidentreplay`, and `lexkurion-app`.
+This policy applies to all public repositories under [`github.com/LexKurion`](https://github.com/LexKurion), including `mcp-safeproxy`, `tracegate`, `lexkurionai`, `promptleak`, `mcp-registry`, `agentcost`, `mcptrim`, `sessionindex`, `privlab`, `skillcrate`, `localtray`, `homebrew-tap`, `hookvault`, `edgeflag`, `pg-deploycheck`, `deployguard-ai`, `incidentreplay`, and `lexkurion-app`.
 
 ## Reporting a Vulnerability
 

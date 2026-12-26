@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-privlab" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e1035"/>
+      <stop offset="0.62" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g-privlab)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="46" height="23" rx="13" fill="rgba(255,255,255,0.08)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M19 11h10" stroke="#fff" stroke-width="2.4"/>
+    <path d="M21 11v8l-8.5 14.5A3 3 0 0 0 15.1 38h17.8a3 3 0 0 0 2.6-4.5L27 19v-8" fill="rgba(255,255,255,0.12)" stroke="#e0f2fe" stroke-width="2"/>
+    <polygon points="24,22 29,26 24,33 19,26" fill="#22d3ee" stroke="#fff" stroke-width="1.4"/>
+    <circle cx="24" cy="26.5" r="1.4" fill="#0f172a"/>
+  </g>
+</svg>
