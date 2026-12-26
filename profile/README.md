@@ -13,6 +13,13 @@ Every tool in the LexKurion suite is MIT-licensed, runs natively on modern Node.
 | [**hookvault**](https://github.com/LexKurion/hookvault) | Self-hosted webhook gateway with HMAC/Stripe/GitHub signature verification, SQLite durable queue, retries, DLQ & 1-click replay dashboard | Hookdeck / Svix per-event bills |
 | [**edgeflag**](https://github.com/LexKurion/edgeflag) | Edge-native feature flags, deterministic percentage rollouts & instant kill switches (Node.js, browsers & Cloudflare Workers KV) | LaunchDarkly per-seat fees |
 | [**pg-deploycheck**](https://github.com/LexKurion/pg-deploycheck) | Zero-config PostgreSQL migration lock analyzer, env schema validator & `.env.example` secret-leak scanner for CI/CD | Production outages from locking SQL & bad deploys |
+| [**lexkurionai**](https://github.com/LexKurion/lexkurionai) | Local MCP bridge to share notes, files, and approved read-only tasks between Claude, GPT/Codex, and Gemini tools | Fragmented AI coding agent workflows |
+| [**promptleak**](https://github.com/LexKurion/promptleak) | Local scanner for credentials, PII, secret env assignments, and source-code fragments in prompts, logs, and MCP transcripts | Accidental data leaks in AI prompts & logs |
+| [**agentcost**](https://github.com/LexKurion/agentcost) | Local SQLite cost ledger and chargeback reports for LLM usage and AI agent tool calls with budget enforcement | Unmonitored AI agent token spend |
+| [**deployguard-ai**](https://github.com/LexKurion/deployguard-ai) | Explainable, deterministic deployment risk scoring and YAML policy checks for migrations, flags, CI, and incidents | Opaque or missed deployment risk gates |
+| [**mcp-registry**](https://github.com/LexKurion/mcp-registry) | Local approved catalog for MCP server definitions with version-change approval resets, capability checks & SQLite/JSONL audit logs | Unvetted MCP server sprawl |
+| [**incidentreplay**](https://github.com/LexKurion/incidentreplay) | Local SQLite incident timeline, chronological replay, and Markdown postmortem generator for traces, deploys & agent decisions | Scattered incident notes & slow postmortems |
+| [**lexkurion-app**](https://github.com/LexKurion/lexkurion-app) | Companion application repository for the LexKurion open-source suite | — |
 
 ## Philosophy
 
@@ -24,8 +31,7 @@ Every tool in the LexKurion suite is MIT-licensed, runs natively on modern Node.
 ## Links
 
 - Website: [lexkurion.com](https://lexkurion.com)
-- Contact: `contact@lexkurion.com`
-- Corporate Sponsorships: `sponsors@lexkurion.com`
+- Contact: `contact@lexkurion.co`
 
 ---
 
