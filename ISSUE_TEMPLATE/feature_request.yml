@@ -1,0 +1,24 @@
+name: Feature Request
+description: Propose a focused improvement or new capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What production workflow or pain point does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed CLI / API design
+      description: Share example commands, flags, config fields, or expected output.
+    validations:
+      required: true
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Alignment check
+      options:
+        - label: Can be implemented with zero runtime dependencies (Node.js built-ins)
