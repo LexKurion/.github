@@ -34,7 +34,7 @@ This Code of Conduct applies within all LexKurion community spaces, including Gi
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to **`contact@lexkurion.co`**. All complaints will be reviewed and investigated promptly and confidentially.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to **`contact@lexkurion.com`**. All complaints will be reviewed and investigated promptly and confidentially.
 
 ## Attribution
 

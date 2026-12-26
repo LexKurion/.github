@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Security Vulnerability (Private Report)
-    url: mailto:contact@lexkurion.co
-    about: Do not open public issues for active security vulnerabilities — email contact@lexkurion.co.
+    url: mailto:contact@lexkurion.com
+    about: Do not open public issues for active security vulnerabilities — email contact@lexkurion.com.
   - name: LexKurion Open-Source Docs & Showcase
     url: https://lexkurion.com/open-source.html
     about: Explore all 12 zero-dependency MIT repositories and interactive demos.

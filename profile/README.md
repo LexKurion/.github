@@ -74,4 +74,4 @@ If any LexKurion tool saves your team engineering hours or reduces production ri
 - Tiers & Enterprise Backing: **[SPONSORS.md](https://github.com/LexKurion/.github/blob/main/SPONSORS.md)**
 - Interactive Showcase: **[lexkurion.com/open-source.html](https://lexkurion.com/open-source.html)**
 - Live Zero-Server Lab: **[lexkurion.com/lab.html](https://lexkurion.com/lab.html)**
-- Contact & Corporate Invoicing: **`contact@lexkurion.co`**
+- Contact & Corporate Invoicing: **`contact@lexkurion.com`**

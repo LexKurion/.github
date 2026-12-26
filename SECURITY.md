@@ -10,7 +10,7 @@ This policy applies to all public repositories under [`github.com/LexKurion`](ht
 
 **Please do not open a public GitHub issue for an active security vulnerability.**
 
-Send a private report to **`contact@lexkurion.co`** including:
+Send a private report to **`contact@lexkurion.com`** including:
 
 - Affected repository name and version / commit
 - Clear reproduction steps or proof of concept
