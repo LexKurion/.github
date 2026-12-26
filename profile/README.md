@@ -8,6 +8,9 @@
   <a href="https://lexkurion.com"><img src="https://img.shields.io/badge/Website-lexkurion.com-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://lexkurion.com/lab.html"><img src="https://img.shields.io/badge/Live%20Lab-PrivLab%20(0--Server)-6d28d9?style=for-the-badge" alt="PrivLab Live" /></a>
   <a href="https://github.com/sponsors/lexkurion"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+  <a href="https://www.npmjs.com/org/lexkurion"><img src="https://img.shields.io/badge/npm-15%20packages-cb3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm packages" /></a>
+  <a href="https://github.com/marketplace?query=lexkurion"><img src="https://img.shields.io/badge/Marketplace-12%20Actions-1d4ed8?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Marketplace Actions" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=LexKurion"><img src="https://img.shields.io/badge/MCP%20Registry-2%20Live-10b981?style=for-the-badge" alt="Official MCP Registry" /></a>
   <a href="https://github.com/LexKurion/.github/blob/main/SPONSORS.md"><img src="https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Dependencies-0%20Runtime-0f172a?style=for-the-badge" alt="Zero Dependencies" />
 </p>
