@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-incidentreplay" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#31102a"/>
+      <stop offset="0.62" stop-color="#be185d"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g-incidentreplay)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="46" height="23" rx="13" fill="rgba(255,255,255,0.08)"/>
+  <g stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M15 20a10 10 0 1 1-.6 8.5" stroke="#fdba74"/>
+    <path d="M13 13v7h7" stroke="#fdba74"/>
+    <polygon points="22,19 30,24 22,29" fill="#fff" stroke="none"/>
+  </g>
+</svg>

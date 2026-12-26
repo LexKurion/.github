@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-promptleak" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1f1135"/>
+      <stop offset="0.62" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g-promptleak)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="46" height="23" rx="13" fill="rgba(255,255,255,0.08)"/>
+  <g stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="11" y="13" width="26" height="22" rx="6" fill="rgba(255,255,255,0.1)"/>
+    <path d="M16 24c2.4-3.5 5.1-5.2 8-5.2s5.6 1.7 8 5.2c-2.4 3.5-5.1 5.2-8 5.2s-5.6-1.7-8-5.2Z" stroke="#fbcfe8"/>
+    <circle cx="24" cy="24" r="2.2" fill="#fff"/>
+    <path d="M14 34 34 14" stroke="#f472b6" stroke-width="2.4"/>
+  </g>
+</svg>

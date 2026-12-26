@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-deployguard-ai" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e1b4b"/>
+      <stop offset="0.62" stop-color="#4338ca"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g-deployguard-ai)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="46" height="23" rx="13" fill="rgba(255,255,255,0.08)"/>
+  <g stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polygon points="24,9 36,16.5 36,31.5 24,39 12,31.5 12,16.5" fill="rgba(56,189,248,0.16)"/>
+    <path d="m24 16 5.5 11.5h-3.6v6h-3.8v-6H18.5L24 16Z" fill="#7dd3fc" stroke="none"/>
+  </g>
+</svg>

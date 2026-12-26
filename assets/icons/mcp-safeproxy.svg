@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g-mcp-safeproxy" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="0.62" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#g-mcp-safeproxy)" stroke="rgba(255,255,255,0.28)" stroke-width="1"/>
+  <rect x="1" y="1" width="46" height="23" rx="13" fill="rgba(255,255,255,0.08)"/>
+  <g stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M24 9 36 14v9c0 8.5-5 13.5-12 16-7-2.5-12-7.5-12-16v-9l12-5Z" fill="rgba(255,255,255,0.14)"/>
+    <path d="M19 24.5 22.5 28 29.5 20.5" stroke="#7dd3fc" stroke-width="2.6"/>
+  </g>
+</svg>

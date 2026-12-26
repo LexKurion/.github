@@ -3,7 +3,7 @@
 LexKurion builds and maintains MIT-licensed production developer tools. Sponsorship funds active maintenance, security updates, documentation, and new open-source releases.
 
 Sponsor on GitHub: **https://github.com/sponsors/lexkurion**  
-Corporate inquiries & custom invoicing: **sponsors@lexkurion.com**
+Corporate inquiries & custom invoicing: **contact@lexkurion.co**
 
 ---
 
@@ -26,7 +26,7 @@ Corporate inquiries & custom invoicing: **sponsors@lexkurion.com**
 ### Corporate Tiers
 
 #### Bronze Sponsor — $150 / month
-- Company logo and link in the README of **all 5 LexKurion repositories**
+- Company logo and link in the README of **all 12 LexKurion open-source repositories**
 - Featured on [lexkurion.com](https://lexkurion.com)
 - Listed in release notes
 
@@ -40,7 +40,7 @@ Corporate inquiries & custom invoicing: **sponsors@lexkurion.com**
 - Everything in Silver Sponsor
 - Custom integration guidance, architecture review, or monthly advisory call (up to 2 hours/month)
 - Priority consideration for enterprise features & security advisories
-- Direct email & invoice/receipt support (`sponsors@lexkurion.com`)
+- Direct email & invoice/receipt support (`contact@lexkurion.co`)
 
 ---
 
